@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web de Daniel</title>
+</head>
+
+<body style="background-color:#0f172a; color:white; font-family:Arial; text-align:center;">
+
+    <h1 style="color:#38bdf8;">🔥 Mi web gamer 🔥</h1>
+
+    <p>Me llamo Daniel y voy a construir algo grande 💰</p>
+
+    <h2>🎮 Mis juegos favoritos</h2>
+
+    <ul style="list-style:none;">
+        <li>GTA5</li>
+        <li>Minecraft</li>
+        <li>FIFA</li>
+    </ul>
+
+    <h2>🚀 Objetivo</h2>
+    <p>Ser millonario creando proyectos en internet</p>
+
+</body>
+</html>
